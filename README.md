@@ -4,7 +4,7 @@ Classifies BBC news text into: business, entertainment, health, politics, scienc
 TF-IDF + Linear SVM.
 
 ## Demo
-Add the Streamlit Cloud link here.
+[Add the Streamlit Cloud link here.](https://news-categorization-g4lgwguqvp57gkoziyduql.streamlit.app/)
 
 ## How to run
 ```
